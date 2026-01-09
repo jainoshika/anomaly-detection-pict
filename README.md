@@ -1,4 +1,4 @@
-# 🏦 Explainable Transaction Anomaly Monitoring System
+# 🏦 SECUREFLOW : Explainable Transaction Anomaly Monitoring System
 
 > A hackathon project for real-time banking fraud detection with full explainability
 
